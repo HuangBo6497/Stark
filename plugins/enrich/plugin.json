@@ -1,0 +1,12 @@
+{
+  "id": "enrich",
+  "name": "Enrich",
+  "version": "1.0.0",
+  "description": "追加处理时间和执行插件信息",
+  "command": ["go", "run", "./plugins/enrich"],
+  "timeout_ms": 2000,
+  "dependencies": [
+    { "id": "uppercase", "version": ">=1.0.0,<2.0.0" }
+  ],
+  "min_host_version": "1.0.0"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "companion_affect",
+  "name": "CompanionAffect",
+  "version": "1.0.0",
+  "description": "面向陪伴型数字人的情绪与动作提示插件，输出情绪标签、动作建议和回复风格",
+  "command": ["go", "run", "./plugins/companion_affect"],
+  "timeout_ms": 2000,
+  "max_retries": 1,
+  "failure_threshold": 2,
+  "cooldown_ms": 5000,
+  "min_host_version": "1.0.0"
+}
+

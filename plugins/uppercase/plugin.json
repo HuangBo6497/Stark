@@ -1,0 +1,11 @@
+{
+  "id": "uppercase",
+  "name": "Uppercase",
+  "version": "1.0.0",
+  "description": "将 data.text 去空格并转为大写",
+  "command": ["go", "run", "./plugins/uppercase"],
+  "timeout_ms": 2000,
+  "max_retries": 1,
+  "failure_threshold": 2,
+  "cooldown_ms": 5000
+}
